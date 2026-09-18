@@ -7,7 +7,6 @@
 3. Ejecutar:
    ```bash
    docker compose up -d
-   ```
 4. url http://localhost/hoteleria-utc-grp-2
 
 ### Opción B: Con XAMPP
