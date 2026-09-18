@@ -5,10 +5,10 @@
 1. Instalar Docker Desktop
 2. Clonar el repo
 3. Ejecutar:
-   \`\`\`bash
+   ```bash
    docker compose up -d
-   \`\`\`
-4. Abre http://localhost
+   ```
+4. Abre http://localhost/hoteleria-utc-grp-2
 
 ### Opción B: Con XAMPP
 
