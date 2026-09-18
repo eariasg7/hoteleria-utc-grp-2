@@ -8,7 +8,7 @@
    ```bash
    docker compose up -d
    ```
-4. Abre http://localhost/hoteleria-utc-grp-2
+4. url http://localhost/hoteleria-utc-grp-2
 
 ### Opción B: Con XAMPP
 
@@ -16,4 +16,4 @@
 2. Copiar la carpeta `hoteleria-utc-grp-2/` de este repo dentro de `C:\xampp\htdocs\`
 3. Abrir phpMyAdmin (http://localhost/phpmyadmin), crear una base de datos llamada `midb`
 4. Importar el archivo `init.sql` en esa base de datos
-5. Abre http://localhost/hoteleria-utc-grp-2
+5. Abrir http://localhost/hoteleria-utc-grp-2
