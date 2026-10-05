@@ -22,6 +22,9 @@
       <li class="nav-item">
         <a class="nav-link" href="#">Con&oacute;zcanos</a>
       </li>
+        <li class="nav-item">
+        <a class="nav-link" href="src/views/servicio.html">Servicios</a>
+      </li>
     </ul>
       <button id="btnLogin" class="btn btn-outline-secondary my-2 my-sm-0" type="button">Reservar</button>
   </div>
