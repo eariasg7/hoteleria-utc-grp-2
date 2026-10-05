@@ -1,8 +1,8 @@
 <!-- Image and text -->
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
+<nav class="navbar navbar-expand-lg navbar-light bg-nav-light">
     <a class="navbar-brand" href="#">
-        <img src="/hoteleria-utc-grp-2/src/assets/img/logo_icono.png" width="30" height="30" class="d-inline-block align-top" alt="">
-        Hotel Aurora
+        <img src="/hoteleria-utc-grp-2/src/assets/img/logo.png" width="30" height="30" class="d-inline-block align-top" alt="">
+        Hotel Sabana
     </a>
   <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
@@ -14,14 +14,15 @@
         <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
       </li>
       <li class="nav-item">
+        <a class="nav-link" href="src/views/dashboard.php">Dashboard</a>
+      </li>
+      <li class="nav-item">
         <a class="nav-link" href="#">Habitaciones</a>
       </li>
       <li class="nav-item">
         <a class="nav-link" href="#">Con&oacute;zcanos</a>
       </li>
     </ul>
-    <form class="form-inline my-2 my-lg-0">
-        <button class="btn btn-outline-secondary my-2 my-sm-0" type="submit">Reservar</button>
-    </form>
+      <button id="btnLogin" class="btn btn-outline-secondary my-2 my-sm-0" type="button">Reservar</button>
   </div>
 </nav>
