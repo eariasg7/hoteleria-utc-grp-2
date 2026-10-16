@@ -4,6 +4,8 @@ namespace App\Repositories;
 
 use PDO;
 use App\Config\Database;
+use App\Models\Usuario;
+use DateTime;
 
 class UsuarioRepository {
 
@@ -26,5 +28,21 @@ class UsuarioRepository {
             ':contrasena' => $password
         ]);
         return $query->fetch() ?: null;
+    }
+
+    public function insertUsuario(Usuario $usuario) : Usuario {
+        $fechaActual = new DateTime();
+        $query = $this->pdo->prepare("INSERT INTO usuarios (nombre, usuario, contrasena, email, creado_en) 
+        VALUES (:nombre, :usuario, :contrasena, :email, :creado)");
+
+        $query->execute([
+            ':nombre' => $usuario->getNombre(),
+            ':usuario' => $usuario->getUsuario(), 
+            ':contrasena' => $usuario->getConstrasena(), 
+            ':email' => $usuario->getEmail(), 
+            ':creado' => $fechaActual->format('Y-m-d H:i:s')
+        ]);
+
+        return $usuario;
     }
 }
