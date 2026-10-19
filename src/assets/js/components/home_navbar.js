@@ -1,7 +1,6 @@
 $(function() {
 
-    $("#btnLogin").on("click", reservar)
-    $("#btnDashboard").on("click", dashboard)
+    $("#btn-reservar").on("click", reservar)
 
     function reservar(e) {
         // para reservar debe estar logueado

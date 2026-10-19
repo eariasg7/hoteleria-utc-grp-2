@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Models\Usuario;
 use App\Repositories\UsuarioRepository;
 
 class UserService {
@@ -18,5 +19,10 @@ class UserService {
         $clave = $credentials['password'] ?? '';
         $u = $this->repo->findByEmalPassword($email, $clave);
         return $u;
+    }
+
+    public function registrarse(array $datos) : void {
+        $usuario = new Usuario($datos);
+        $this->repo->insertUsuario($usuario);
     }
 }

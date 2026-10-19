@@ -1,93 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hotel Sabana | Log in</title>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hotel Sabana | Log in</title>
 
-  <!-- Google Font: Source Sans Pro -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="../assets/adminlte/plugins/fontawesome-free/css/all.min.css">
-  <!-- icheck bootstrap -->
-  <link rel="stylesheet" href="../assets/adminlte/plugins/icheck-bootstrap/icheck-bootstrap.min.css">
-  <!-- Theme style -->
-  <link rel="stylesheet" href="../assets/adminlte/dist/css/adminlte.min.css">
-</head>
-<body class="hold-transition login-page">
-<div class="login-box">
-  <!-- /.login-logo -->
-  <div class="card card-outline card-primary">
-    <div class="card-header text-center">
-      <a href="../../index.php" class="h1"><b>Admin</b>LTE</a>
-    </div>
-    <div class="card-body">
-      <p class="login-box-msg">Sign in to start your session</p>
+    <!-- Google Font: Source Sans Pro -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../assets/adminlte/plugins/fontawesome-free/css/all.min.css">
+    <!-- icheck bootstrap -->
+    <link rel="stylesheet" href="../assets/adminlte/plugins/icheck-bootstrap/icheck-bootstrap.min.css">
+    <!-- Theme adminlte style -->
+    <link rel="stylesheet" href="../assets/adminlte/dist/css/adminlte.min.css">
+    <!-- main style -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+  </head>
+  <body class="hold-transition login-htl-page">
+    <div class="login-box">
+      <!-- /.login-logo -->
+      <div class="card card-outline card-htl-primary">
+        <div class="card-header text-center">
+          <a class="navbar-brand navbar-brand-logo" href="../../index.php">
+                <!-- SVG Line-Art Logo Emblem (Orchid + City Skyline) -->
+                <div class="logo-svg-wrapper">
+                    <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-100 h-100">
+                        <!-- City Buildings -->
+                        <path d="M62 60 V28 H76 V60" />
+                        <path d="M76 60 V38 H88 V60" />
+                        <path d="M68 34 H70" />
+                        <path d="M68 40 H70" />
+                        <path d="M80 44 H82" />
+                        <path d="M80 50 H82" />
+                        <!-- Sun Rays -->
+                        <path d="M92 48 L97 45" />
+                        <path d="M95 56 L101 56" />
+                        <path d="M91 63 L96 66" />
+                        <!-- Orchid Flower Continuous Line -->
+                        <path d="M52 38 C42 22, 28 32, 40 46 C24 42, 18 56, 36 62 C26 72, 40 82, 50 68 C58 80, 72 70, 60 58 C74 54, 68 38, 52 38 Z" stroke-width="2.2" />
+                        <path d="M48 48 C44 52, 44 56, 48 58 C52 56, 52 52, 48 48 Z" fill="currentColor" fill-opacity="0.12" />
+                        <!-- Elegant Waves -->
+                        <path d="M15 76 C 45 60, 75 92, 105 76" stroke-width="2.2" />
+                        <path d="M25 84 C 55 68, 85 96, 100 82" stroke-width="1.8" opacity="0.7" />
+                    </svg>
+                </div>
+                <!-- Brand Text -->
+                <div class="d-flex flex-column">
+                    <h1 class="brand-title">SABANA</h1>
+                    <span class="brand-subtitle">SAN JOSÉ | COSTA RICA</span>
+                    <span class="brand-tagline d-none d-sm-block">CIUDAD • ELEGANCIA • NATURALEZA</span>
+                </div>
+            </a>
+        </div>
+        <div class="card-body">
+          <p class="login-box-msg">Ingresa para iniciar tu sesi&oacute;n</p>
 
-      <form id="login-form">
-        <div class="input-group mb-3">
-          <input id="email" type="email" class="form-control" placeholder="Email">
-          <div class="input-group-append">
-            <div class="input-group-text">
-              <span class="fas fa-envelope"></span>
+          <form id="login-form">
+            <div class="input-group mb-3">
+              <input id="email" type="email" class="form-control custom-input" placeholder="Email">
+              <div class="input-group-append">
+                <div class="input-group-text">
+                  <span class="fas fa-envelope"></span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-        <div class="input-group mb-3">
-          <input id="password" type="password" class="form-control" placeholder="Password">
-          <div class="input-group-append">
-            <div class="input-group-text">
-              <span class="fas fa-lock"></span>
+            <div class="input-group mb-3">
+              <input id="password" type="password" class="form-control custom-input" placeholder="Password">
+              <div class="input-group-append">
+                <div class="input-group-text">
+                  <span class="fas fa-lock"></span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-8">
-            <div class="icheck-primary">
-              <input type="checkbox" id="remember">
-              <label for="remember">
-                Remember Me
-              </label>
+            <div class="row">
+              <div class="col-12">
+                <button type="submit" class="btn btn-sabana-primary btn-block">Inicia Sesi&oacute;n</button>
+              </div>
             </div>
-          </div>
-          <!-- /.col -->
-          <div class="col-4">
-            <button type="submit" class="btn btn-primary btn-block">Sign In</button>
-          </div>
-          <!-- /.col -->
-        </div>
-      </form>
+          </form>
 
-      <div class="social-auth-links text-center mt-2 mb-3">
-        <a href="#" class="btn btn-block btn-primary">
-          <i class="fab fa-facebook mr-2"></i> Sign in using Facebook
-        </a>
-        <a href="#" class="btn btn-block btn-danger">
-          <i class="fab fa-google-plus mr-2"></i> Sign in using Google+
-        </a>
+          <p class="mb-1 mt-2">
+            <a href="./forgot-password.html" class="link-primary">Olvid&eacute; mi contraseña</a>
+          </p>
+          <p class="mb-0">
+            <a href="./register.html" class="text-center link-primary">Reg&iacute;strese</a>
+          </p>
+
+        </div>
+        <!-- /.card-body -->
       </div>
-      <!-- /.social-auth-links -->
-
-      <p class="mb-1">
-        <a href="forgot-password.html">I forgot my password</a>
-      </p>
-      <p class="mb-0">
-        <a href="register.html" class="text-center">Register a new membership</a>
-      </p>
+      <!-- /.card -->
     </div>
-    <!-- /.card-body -->
-  </div>
-  <!-- /.card -->
-</div>
-<!-- /.login-box -->
+    <!-- /.login-box -->
 
-<!-- jQuery -->
-<script src="../assets/adminlte/plugins/jquery/jquery.min.js"></script>
-<!-- Bootstrap 4 -->
-<script src="../assets/adminlte/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
-<!-- AdminLTE App -->
-<script src="../assets/adminlte/dist/js/adminlte.min.js"></script>
-<!-- js de funcionalidad -->
- <script src="../assets/js/components/login.js"></script>
-</body>
+    <!-- jQuery -->
+    <script src="../assets/adminlte/plugins/jquery/jquery.min.js"></script>
+    <!-- Bootstrap 4 -->
+    <script src="../assets/adminlte/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- AdminLTE App -->
+    <script src="../assets/adminlte/dist/js/adminlte.min.js"></script>
+    <!-- js de funcionalidad -->
+    <script src="../assets/js/components/login.js"></script>
+    <!-- flashy para notificaciones -->
+    <script src="../assets/js/flashy.js"></script>
+  </body>
 </html>

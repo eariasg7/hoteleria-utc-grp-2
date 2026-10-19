@@ -14,11 +14,29 @@ class AuthController {
         
         if (!$usuario) {
             http_response_code(400);
-            echo json_encode(["error" => "Email y contraseña son obligatorios"]);
+            echo json_encode(["error" => "Email y/o contraseña incorrectos"]);
             return;
         }
 
         return $usuario;
+    }
+
+    public function registrarse() {
+        $userdata = $this->leerJson();
+        foreach ($userdata as $key => $value) {
+            if(empty($value)) {
+                http_response_code(400);
+                echo json_encode(["error" => "Faltan datos: $value"]);
+                return;
+            }
+        }
+        $this->service->registrarse($userdata);
+
+        echo json_encode([
+            "mensaje" => "Usuario registrado correctamente",
+            "datos"   => $userdata,
+        ]);
+        return;
     }
 
     private function leerJson(): array {
