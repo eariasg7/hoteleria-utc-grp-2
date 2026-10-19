@@ -17,7 +17,7 @@
         <a class="nav-link" href="src/views/dashboard.php">Dashboard</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#">Habitaciones</a>
+        <a class="nav-link" href="src/views/habitaciones.html">Habitaciones</a>
       </li>
       <li class="nav-item">
         <a class="nav-link" href="#">Con&oacute;zcanos</a>
