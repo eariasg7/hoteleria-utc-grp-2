@@ -12,6 +12,13 @@ class Usuario {
     private string $email;
     private DateTime $creado_en;
 
+    public function __construct(array $datos) {
+        $this->nombre = trim($datos['nombre'] ?? '');
+        $this->usuario = trim($datos['usuario'] ?? '');
+        $this->contrasena = trim($datos['contrasena'] ?? '');
+        $this->email = trim($datos['email'] ?? '');
+    }
+
     public function getId(): ?int {
         return $this->id;
     }
