@@ -514,3 +514,19 @@ body {
     border-radius: 50%;
     pointer-events: none;
 }
+
+.formulario_registro{
+    display: grid;
+    align-items: center;
+    justify-content: center;  
+    margin-bottom: 20px;
+       
+}
+
+.formulario_registro input {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #d4d2d2;
+    border-radius: 10px;
+    
+}

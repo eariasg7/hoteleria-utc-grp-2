@@ -52,6 +52,24 @@
                             </div>
                     </a>
                 </nav>
+                
+                    <h2 class="text-center mb-4">Reservación de habitaciones</h2>                    
+                    <form class="formulario_registro">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text"
+                        name="nombre"
+                        id="nombre"
+                        placeholder="Ingrese su nombre"
+                        required>
+                    </form>
+                    
+                
+                
+
+                <footer>
+                    <?php include __DIR__ . '/../components/footer.php'; ?>
+                </footer>
+                
             </div>        
     </body>
 </html> 
