@@ -515,18 +515,29 @@ body {
     pointer-events: none;
 }
 
+.contenedor {
+width: 75%;   
+background-color: white;
+border: #072520 2px solid;
+border-radius: 10px;
+margin: 30px auto;
+}
+
 .formulario_registro{
     display: grid;
-    align-items: center;
-    justify-content: center;  
-    margin-bottom: 20px;
-       
+    padding: 10px;
+    margin-bottom: 10px;   
 }
 
 .formulario_registro input {
-    width: 250px;
-    padding: 10px;
+
+    width: 100%;
+    padding: 5px;
     border: 1px solid #d4d2d2;
-    border-radius: 10px;
-    
+    border-radius: 20px;
+    margin-bottom: 10px;
+        
 }
+
+
+

@@ -52,18 +52,38 @@
                             </div>
                     </a>
                 </nav>
-                
-                    <h2 class="text-center mb-4">Reservación de habitaciones</h2>                    
-                    <form class="formulario_registro">
-                        <label for="nombre">Nombre completo</label>
-                        <input type="text"
-                        name="nombre"
-                        id="nombre"
-                        placeholder="Ingrese su nombre"
-                        required>
-                    </form>
-                    
-                
+                <main>
+                    <div class="contenedor">
+                        <h2 class="text-center mb-2">Reservación de habitaciones</h2>                    
+                            <p class="text-center text-muted mb-4">
+                                Complete los datos para realizar su reservación
+                            </p>
+                        <form class="formulario_registro">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text"
+                            name="nombre"
+                            id="nombre"
+                            placeholder=" Ingrese su nombre"
+                            required>
+
+                            <label for="documento">Numero de Identidad</label>
+                            <input type="text"
+                            name="documento"
+                            id="documento"
+                            placeholder=" Numero de Identidad"
+                            required>
+                            
+                            <label for="email">Correo Electronico</label>
+                            <input type="email"
+                            name="email"
+                            id="email"
+                            placeholder=" Correo electronico"
+                            required> 
+
+                            <button type="submit" class="btn btn-sabana-primary btn-block mt-3">Reservar ahora</button>
+                        </form>
+                    </div>  
+                </main>
                 
 
                 <footer>
