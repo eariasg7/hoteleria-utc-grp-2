@@ -1,5 +1,5 @@
 
-body { /* estilo de la pagina  */
+body {
     font-family: "Inter", sans-serif;
     margin: 0;
     padding: 0;
@@ -7,15 +7,17 @@ body { /* estilo de la pagina  */
     color: #333;
 }
 
-header { /* Decoracion del titulo*/
+/* Header */
+
+header {
     text-align: center;
     padding: 32px 16px;
 }
+
 header h1 {
     color: #0077cc;
     text-decoration: underline;
 }
-
 
 h1 {
     font-size: 36px;
@@ -23,8 +25,9 @@ h1 {
     font-weight: 600;
 }
 
+/* SECCIÓN DE LAS HABITACIONES */
 
-.habitaciones { /* acomodo del bloque de las habitaciones */
+.habitaciones {
     max-width: 1200px;
     margin: auto;
     padding: 32px;
@@ -33,65 +36,64 @@ h1 {
     gap: 48px;
 }
 
+/* TARJETAS DE DESCRIPCION DE HABITACIÓNES  */
 
-.habitacion { /* decoracion del los bloque de las habitaciones */
+.habitacion {
     background: #fff;
     padding: 32px;
     border-radius: 14px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
-
-.habitacion .nombre { /*  diseno del titulo*/
-    margin-bottom: 16px;
+.habitacion .nombre {
+    margin-bottom: 20px;
     font-size: 29px;
     font-weight: 600;
+    color: #0077cc;
 }
 
+/* CARRUSEL BOOTSTRAP */
 
-.imagenes { /* Galeria de imagenes */
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+.carousel {
+    margin: 20px 0;
 }
 
-
-.imagenes img:first-child { /* Imagen principal */
+.carousel-item img {
     width: 100%;
-    height: 350px;
+    height: 500px;
     object-fit: cover;
     border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+/* CONTROLES DEL CARRUSEL */
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 10%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 50%;
+    padding: 20px;
 }
 
 
-.imagenes .thumbs { /* acomodo de galeria debajo de la imagen principal */
-    display: flex;
-    gap: 8px;
+.carousel-indicators li {
+    background-color: #0077cc;
 }
 
-.imagenes .thumbs img {
-    width: 100px;
-    height: 70px;
-    object-fit: cover;
-    border-radius: 8px;
-    cursor: pointer;
-    opacity: 0.85;
-    transition: 0.2s ease;
-}
+/*DESCRIPCIÓN */
 
-.imagenes .thumbs img:hover {
-    opacity: 1;
-    transform: scale(1.05);
-}
-
-
-
-.descripcion { /* caracteristicas para el precio*/
+.descripcion {
     font-size: 16px;
     line-height: 1.6;
+    margin-top: 20px;
     margin-bottom: 16px;
 }
+
+/*  PRECIO */
 
 .precio {
     font-size: 20px;
@@ -99,14 +101,38 @@ h1 {
     color: #0077cc;
 }
 
+/* EFECTOS*/
 
-@media (max-width: 768px) { /* Uso de media query para hacerlo responsivo */
-    .imagenes {
-        grid-template-columns: 1fr;
+.habitacion:hover {
+    transform: translateY(-3px);
+    transition: 0.3s ease;
+}
+
+/*media Query */
+
+@media (max-width: 768px) {
+
+    .habitaciones {
+        padding: 15px;
     }
 
-    .imagenes img:not(:first-child) {
-        height: 80px;
-        display: inline-block;
+    .habitacion {
+        padding: 20px;
+    }
+
+    .habitacion .nombre {
+        font-size: 24px;
+    }
+
+    .carousel-item img {
+        height: 250px;
+    }
+
+    .descripcion {
+        font-size: 15px;
+    }
+
+    .precio {
+        font-size: 18px;
     }
 }

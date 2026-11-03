@@ -1,12 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Habitaciones</title>
+    <!-- libreria bootstrap -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
     <link rel="stylesheet" href="../assets/css/habitaciones.css">
     <link rel="stylesheet" href="../assets/css/main.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+ 
  
 </head>
 <body>
@@ -47,87 +45,251 @@
         </a>
     </div>
 </nav>
-                <div class="alert alert-primary" role="alert">
-                This is a primary alert—check it out!
-                </div>
+
     </header>
 
     <section class="habitaciones">
 
-        
         <article class="habitacion">
-            <h2 class="nombre">Habitacion Sencilla</h2>
 
-            <div class="imagenes">
-                <img src="../assets/img/habitaciones/sencilla-ada-interior-2.jpg" alt="Habitacion sencilla interior ">
-                <div class="thumbs">
-                    <img src="../assets/img/habitaciones/sencilla-bathroom-2.jpg" alt="Habitacion sencilla bathroom">
-                    <img src="../assets/img/habitaciones/sencilla-vista-estadio.jpg" alt="Habitacion sencilla vista">
-                    <img src="../assets/img/habitaciones/sencilla-king-view.avif" alt="Habitacion sencilla cama">
-                    <img src="../assets/img/habitaciones/sencilla-bathroom.avif" alt="Habitacion sencilla bathroom 2">
-                </div>
+    <h2 class="nombre">Habitación Sencilla</h2>
 
-  
+    <div id="carouselSencilla" class="carousel slide" data-ride="carousel">
+
+        <ol class="carousel-indicators">
+            <li data-target="#carouselSencilla" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselSencilla" data-slide-to="1"></li>
+            <li data-target="#carouselSencilla" data-slide-to="2"></li>
+            <li data-target="#carouselSencilla" data-slide-to="3"></li>
+            <li data-target="#carouselSencilla" data-slide-to="4"></li>
+        </ol>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/sencilla-ada-interior-2.jpg"
+                     alt="Habitación sencilla">
             </div>
 
-            <p class="descripcion">
-                Ideal para una persona o una pareja. Incluye cama king size, baño privado, escritorio y WiFi de alta velocidad.
-            </p>
-
-            <p class="precio">
-                Precio: $45 por noche
-            </p>
-        </article>
-
-        <article class="habitacion">
-            <h2 class="nombre">Habitacion Doble</h2>
-
-            <div class="imagenes">
-                <img src="../assets/img/habitaciones/doble-interior-1.jpg" alt="Habitacion doble interior">
-                <div class="thumbs">
-                    <img src="../assets/img/habitaciones/doble-bathroom-hi-hisa-6.jpg" alt="Habitacion doble bathroom">
-                    <img src="../assets/img/habitaciones/doble-hi-hisa-5.avif" alt="Habitacin doble camas">
-                    <img src="../assets/img/habitaciones/doble-hi-hisa-7.avif" alt="Habitacion doble interior">
-                    <img src="../assets/img/habitaciones/doble-interior-2.avif" alt="Habitacion doble interior escritorio">
-                </div>
-
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/sencilla-bathroom-2.jpg"
+                     alt="Baño">
             </div>
 
-            <p class="descripcion">
-                habitacion familiar perfecta para la parejas que viajen con hijos, grupos de amigos o aquellas personas que busquen espacio extra . Cuenta con dos camas queen, baño privado, TV, aire acondicionado y escritorio para trabajo.
-            </p>
-
-            <p class="precio">
-                Precio: $75 por noche
-            </p>
-        </article>
-
-        
-        <article class="habitacion">
-            <h2 class="nombre">Habitacion Deluxe</h2>
-
-            <div class="imagenes">
-                <img src="../assets/img/habitaciones/deluxe-presidencial-bed.jpg" alt="Habitacion deluxe cama">
-                <div class="thumbs">
-                    <img src="../assets/img/habitaciones/deluxe-bathroom-hi-hisa-4.jpg" alt="Habitacion bathroom">
-                    <img src="../assets/img/habitaciones/deluxe-presidencial-view.jpg" alt="Habitacion deluxe view">
-                    <img src="../assets/img/habitaciones/deluxe-bathroom-balcony.avif" alt="Habitacion deluxe balcony bathroom">
-                    <img src="../assets/img/habitaciones/deluxe -roombalconynorth.avif" alt="Habitacion deluxe balcony north">
-                </div>
-
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/sencilla-vista-estadio.jpg"
+                     alt="Vista">
             </div>
 
-            <p class="descripcion">
-                Espacio amplio con cama king, jacuzzi, sala de estar, vista panoramica, zona de trabajo y servicios premium.
-            </p>
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/sencilla-king-view.avif"
+                     alt="Cama">
+            </div>
 
-            <p class="precio">
-                Precio: $120 por noche
-            </p>
-        </article>
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/sencilla-bathroom.avif"
+                     alt="Baño">
+            </div>
+
+        </div>
+
+        <a class="carousel-control-prev"
+           href="#carouselSencilla"
+           role="button"
+           data-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </a>
+
+        <a class="carousel-control-next"
+           href="#carouselSencilla"
+           role="button"
+           data-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </a>
+
+    </div>
+
+    <p class="descripcion">
+        Ideal para una persona o una pareja. Incluye cama king size,
+        baño privado, escritorio y WiFi de alta velocidad.
+    </p>
+
+    <p class="precio">
+        Precio: $45 por noche
+    </p>
+
+   </article>
+
+    <article class="habitacion">
+
+    <h2 class="nombre">Habitación Doble</h2>
+
+    <div id="carouselDoble" class="carousel slide" data-ride="carousel">
+
+        <ol class="carousel-indicators">
+            <li data-target="#carouselDoble" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselDoble" data-slide-to="1"></li>
+            <li data-target="#carouselDoble" data-slide-to="2"></li>
+            <li data-target="#carouselDoble" data-slide-to="3"></li>
+            <li data-target="#carouselDoble" data-slide-to="4"></li>
+        </ol>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/doble-interior-1.jpg"
+                     alt="Habitación doble interior">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/doble-bathroom-hi-hisa-6.jpg"
+                     alt="Baño habitación doble">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/doble-hi-hisa-5.avif"
+                     alt="Habitación doble camas">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/doble-hi-hisa-7.avif"
+                     alt="Habitación doble">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/doble-interior-2.avif"
+                     alt="Habitación doble escritorio">
+            </div>
+
+        </div>
+
+        <a class="carousel-control-prev"
+           href="#carouselDoble"
+           role="button"
+           data-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </a>
+
+        <a class="carousel-control-next"
+           href="#carouselDoble"
+           role="button"
+           data-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </a>
+
+    </div>
+
+    <p class="descripcion">
+        Habitación familiar perfecta para parejas que viajen con hijos,
+        grupos de amigos o personas que busquen espacio extra.
+        Cuenta con dos camas queen, baño privado, TV, aire acondicionado
+        y escritorio para trabajo.
+    </p>
+
+    <p class="precio">
+        Precio: $75 por noche
+    </p>
+
+    </article>
+    <article class="habitacion">
+
+    <h2 class="nombre">Habitación Deluxe</h2>
+
+    <div id="carouselDeluxe" class="carousel slide" data-ride="carousel">
+
+        <ol class="carousel-indicators">
+            <li data-target="#carouselDeluxe" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselDeluxe" data-slide-to="1"></li>
+            <li data-target="#carouselDeluxe" data-slide-to="2"></li>
+            <li data-target="#carouselDeluxe" data-slide-to="3"></li>
+            <li data-target="#carouselDeluxe" data-slide-to="4"></li>
+        </ol>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/deluxe-presidencial-bed.jpg"
+                     alt="Habitación Deluxe cama">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/deluxe-bathroom-hi-hisa-4.jpg"
+                     alt="Baño Deluxe">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/deluxe-presidencial-view.jpg"
+                     alt="Vista Deluxe">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/deluxe-bathroom-balcony.avif"
+                     alt="Baño con balcón">
+            </div>
+
+            <div class="carousel-item">
+                <img class="d-block w-100"
+                     src="../assets/img/habitaciones/deluxe-roombalconynorth.avif"
+                     alt="Balcón Deluxe">
+            </div>
+
+        </div>
+
+        <a class="carousel-control-prev"
+           href="#carouselDeluxe"
+           role="button"
+           data-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </a>
+
+        <a class="carousel-control-next"
+           href="#carouselDeluxe"
+           role="button"
+           data-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </a>
+
+    </div>
+
+    <p class="descripcion">
+        Espacio amplio con cama king, jacuzzi, sala de estar,
+        vista panorámica, zona de trabajo y servicios premium.
+    </p>
+
+    <p class="precio">
+        Precio: $120 por noche
+    </p>
+
+</article>
 
     </section>  
-     <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
 </body>
