@@ -62,7 +62,7 @@
             <li data-target="#carouselSencilla" data-slide-to="2"></li>
             <li data-target="#carouselSencilla" data-slide-to="3"></li>
             <li data-target="#carouselSencilla" data-slide-to="4"></li>
-        </ol>
+        </ol> 
 
         <div class="carousel-inner">
 
@@ -115,7 +115,6 @@
             <span class="carousel-control-next-icon"></span>
 
         </a>
-
     </div>
 
     <p class="descripcion">
@@ -126,6 +125,9 @@
     <p class="precio">
         Precio: $45 por noche
     </p>
+    <a href="" class="btn btn-lg btn-primary btn-consultar">
+        Revisar Disponibilidad
+    </a>
 
    </article>
 
@@ -207,6 +209,9 @@
     <p class="precio">
         Precio: $75 por noche
     </p>
+    <a href="" class="btn btn-lg btn-primary btn-consultar">
+        Revisar Disponibilidad
+    </a>
 
     </article>
     <article class="habitacion">
@@ -285,6 +290,9 @@
     <p class="precio">
         Precio: $120 por noche
     </p>
+    <a href="" class="btn btn-lg btn-primary btn-consultar">
+        Revisar Disponibilidad
+    </a>
 
 </article>
 
