@@ -514,3 +514,77 @@ body {
     border-radius: 50%;
     pointer-events: none;
 }
+
+.contenedor { 
+width: 50%;   
+background-color: white;
+border: #072520 2px solid;
+border-radius: 10px;
+margin: 30px auto;
+padding: 30px;
+}
+
+
+.formulario_registro{
+    display: grid;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.formulario_registro input {
+
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #d4d2d2;
+    border-radius: 20px;
+    margin-bottom: 10px;     
+}
+
+
+.formulario_registro input {
+    width: 95%;
+    padding: 5px;
+    border: 1px solid #d4d2d2;
+    border-radius: 20px;
+    margin-bottom: 10px;     
+}
+
+.contenedor_horas {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.campo_fecha {  
+    width: 100%;
+    border-radius: 20px;
+}
+
+.campo_fecha input{  
+    width: 90%;
+    padding: 5px;
+    border: 1px solid #d4d2d2;
+    border-radius: 20px;
+     color: gray;
+}
+
+.contenedor_habitaciones {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.campo_habitacion {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.campo_habitacion select {
+    width: 90%;
+    padding: 5px;
+    border: 1px solid #d4d2d2;
+    border-radius: 20px;  
+     color: gray;
+}
