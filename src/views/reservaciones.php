@@ -63,14 +63,21 @@
                             <input type="text"
                             name="nombre"
                             id="nombre"
-                            placeholder=" Ingrese su nombre"
+                            placeholder=" Nombre y Apellidos"
                             required>
 
                             <label for="documento">Numero de Identidad</label>
                             <input type="text"
                             name="documento"
                             id="documento"
-                            placeholder=" Numero de Identidad"
+                            placeholder="Ejemplo: 1-2345-6789"
+                            required>
+
+                            <label for="telefono">Numero de telefono</label>
+                            <input type="text"
+                            name="telefono"
+                            id="telefono"
+                            placeholder=" Numero de telefono"
                             required>
                             
                             <label for="email">Correo Electronico</label>
@@ -80,7 +87,55 @@
                             placeholder=" Correo electronico"
                             required> 
 
+                            <div class="contenedor_habitaciones">
+                                <div class="campo_habitacion">
+                                    <label for="habitacion">Tipo de habitación</label>
+                                    <select name="habitacion" id="habitacion" required>
+                                        <option value="" disabled selected>
+                                            Tipo de habitación
+                                        </option>
+                                        <option value="individual">Estandar</option>
+                                        <option value="doble">Superior</option>
+                                        <option value="suite">Suite</option>
+                                    </select>
+                                </div>
+
+                                <div class="campo_habitacion">
+                                    <label for="personas">Cantidad de huespedes</label>
+                                    <select name="personas" id="personas" required>
+                                        <option value="" disabled selected>
+                                            Huespedes
+                                        </option>
+                                        <option value="1">1 huesped</option>
+                                        <option value="2">2 huespedes</option>
+                                        <option value="3">3 huespedes</option>
+                                        <option value="4">4 huespedes</option>
+                                    </select>
+                                </div>
+
+                            </div>                            
+
+                            <div class="contenedor_horas">
+                                <div class="campo_fecha">
+                                    <label for="entrada">Fecha de entrada</label>
+                                    <input type="date"
+                                    name="entrada"
+                                    id="entrada"
+                                    required>
+                                </div>
+                                <div class="campo_fecha">
+                                    <label for="salida">Fecha de salida</label>
+                                    <input type="date"
+                                    name="salida"
+                                    id="salida"
+                                    required>  
+                                </div>                              
+                            </div>                        
+                            
                             <button type="submit" class="btn btn-sabana-primary btn-block mt-3">Reservar ahora</button>
+                            </div>                            
+
+                            
                         </form>
                     </div>  
                 </main>
