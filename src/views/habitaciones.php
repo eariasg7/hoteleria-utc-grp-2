@@ -13,7 +13,7 @@
     <div class="container">
         
         <!-- BRAND / LOGO -->
-        <a class="navbar-brand navbar-brand-logo" href="#">
+        <a class="navbar-brand navbar-brand-logo" href="../../index.php">
             <!-- SVG Line-Art Logo Emblem (Orchid + City Skyline) -->
             <div class="logo-svg-wrapper">
                 <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-100 h-100">
@@ -52,7 +52,7 @@
 
         <article class="habitacion">
 
-    <h2 class="nombre">Habitación Sencilla</h2>
+    <h2 class="nombre">Habitación Estándar</h2>
 
     <div id="carouselSencilla" class="carousel slide" data-ride="carousel">
 
@@ -133,7 +133,7 @@
 
     <article class="habitacion">
 
-    <h2 class="nombre">Habitación Doble</h2>
+    <h2 class="nombre">Habitación Superior</h2>
 
     <div id="carouselDoble" class="carousel slide" data-ride="carousel">
 
@@ -216,7 +216,7 @@
     </article>
     <article class="habitacion">
 
-    <h2 class="nombre">Habitación Deluxe</h2>
+    <h2 class="nombre">Suite Deluxe</h2>
 
     <div id="carouselDeluxe" class="carousel slide" data-ride="carousel">
 
