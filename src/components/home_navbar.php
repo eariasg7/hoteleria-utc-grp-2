@@ -1,6 +1,5 @@
  <nav class="navbar navbar-expand-lg navbar-light navbar-sabana sticky-top">
-        <div class="container">
-            
+        <div class="d-flex flex-wrap justify-content-between">
             <!-- BRAND / LOGO -->
             <a class="navbar-brand navbar-brand-logo" href="#">
                 <!-- SVG Line-Art Logo Emblem (Orchid + City Skyline) -->
@@ -29,7 +28,6 @@
                 <div class="d-flex flex-column">
                     <h1 class="brand-title">SABANA</h1>
                     <span class="brand-subtitle">SAN JOSÉ | COSTA RICA</span>
-                    <span class="brand-tagline d-none d-sm-block">CIUDAD • ELEGANCIA • NATURALEZA</span>
                 </div>
             </a>
 
@@ -61,15 +59,17 @@
                         <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/ubicacion.html">Ubicación</a>
                     </li>
                 </ul>
-
                 <div class="my-2 my-lg-0 ml-lg-3 d-flex align-items-center">
                     <a href="#reservar" id="btn-reservar" class="btn btn-sabana-primary btn-block d-lg-inline-block">
                         <i class="far fa-calendar-alt mr-1"></i> Reservar Ahora
                     </a>
                 </div>
-
+                <div class="my-2 my-lg-0 ml-lg-3 d-flex align-items-center">
+                    <a href="#reservar" id="btn-reservar" class="btn btn-sabana-primary btn-block d-lg-inline-block">
+                        <i class="far fa-right-to-bracket mr-1"></i> Login
+                    </a>
+                </div>
             </div>
-
         </div>
     </nav>
 

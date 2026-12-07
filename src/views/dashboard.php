@@ -17,7 +17,7 @@
         </div>
 
         <!-- Navbar -->
-        <?php include __DIR__ . '/../components/navbar.php'; ?>
+        <?php include __DIR__ . '/../components/dashboard_navbar.php'; ?>
         <!-- /.navbar -->
 
         <!-- Main Sidebar Container -->
