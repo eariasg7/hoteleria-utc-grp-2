@@ -8,6 +8,7 @@
  
 </head>
 <body>
+<<<<<<< Updated upstream
       <header>
           <nav class="navbar navbar-expand-lg navbar-light navbar-sabana sticky-top">
     <div class="container">
@@ -46,6 +47,13 @@
     </div>
 </nav>
 
+=======
+<header class="hold-transition layout-top-nav">
+    <div class="wrapper">
+            <!-- componente para el navbar -->
+            <?php include __DIR__ . '/../components/home_navbar.php'; ?>
+</div>
+>>>>>>> Stashed changes
     </header>
 
     <section class="habitaciones">
@@ -297,6 +305,13 @@
 </article>
 
     </section>  
+    <footer>
+        <div class="wrapper">
+      <?php include __DIR__ . '/../components/footer.php'; ?>
+        </div>
+        <?php include __DIR__ . '/../views/includes/js-includes.php'; ?>
+        <script src="/hoteleria-utc-grp-2/src/assets/js/components/home_navbar.js"></script>
+    </footer>
 <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>

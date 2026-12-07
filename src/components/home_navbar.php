@@ -46,7 +46,7 @@
                         <a class="nav-link" href="#inicio">Inicio <span class="sr-only">(actual)</span></a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#habitaciones">Habitaciones</a>
+                        <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/habitaciones.php">Habitaciones</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#experiencias">Gastronomía</a>
