@@ -48,7 +48,6 @@
                             <div class="d-flex flex-column">
                                 <h1 class="brand-title">SABANA</h1>
                                 <span class="brand-subtitle">SAN JOSÉ | COSTA RICA</span>
-                                <span class="brand-tagline d-none d-sm-block">CIUDAD • ELEGANCIA • NATURALEZA</span>
                             </div>
                     </a>
                 </nav>
@@ -101,7 +100,7 @@
                                 </div>
 
                                 <div class="campo_habitacion">
-                                    <label for="personas">Cantidad de huespedes</label>
+                                    <label for="personas">Huespedes</label>
                                     <select name="personas" id="personas" required>
                                         <option value="" disabled selected>
                                             Huespedes
@@ -145,6 +144,9 @@
                     <?php include __DIR__ . '/../components/footer.php'; ?>
                 </footer>
                 
-            </div>        
+            </div>    
+            
+            <script src="../assets/js/reservaciones.js"></script>
+            
     </body>
 </html> 
