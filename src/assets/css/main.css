@@ -5,6 +5,8 @@
     --brand-muted: #2C5A4F;       
     --brand-gold: #C5A059;    
     --brand-gold-light: #EAD096;
+    --bordes_texto:#C5A059;
+    --color_placeholder:#aaa7a7;
     --card-shadow: 0 10px 25px rgba(16, 70, 61, 0.08);    
 }
 
@@ -515,8 +517,10 @@ body {
     pointer-events: none;
 }
 
+/*Reservaciones Inicio*/
+
 .contenedor { 
-width: 50%;   
+width: 75%;   
 background-color: white;
 border: #072520 2px solid;
 border-radius: 10px;
@@ -533,20 +537,14 @@ padding: 30px;
 
 .formulario_registro input {
 
-    width: 100%;
-    padding: 5px;
-    border: 1px solid #d4d2d2;
+    padding: 15px;
+    border: 1px solid var(--bordes_texto);
     border-radius: 20px;
-    margin-bottom: 10px;     
+    margin-bottom: 20px;     
 }
 
-
-.formulario_registro input {
-    width: 95%;
-    padding: 5px;
-    border: 1px solid #d4d2d2;
-    border-radius: 20px;
-    margin-bottom: 10px;     
+.formulario_registro input::placeholder {
+    color: var(--color_placeholder);
 }
 
 .contenedor_horas {
@@ -563,10 +561,10 @@ padding: 30px;
 
 .campo_fecha input{  
     width: 90%;
-    padding: 5px;
-    border: 1px solid #d4d2d2;
+    padding: 15px;
+    border: 1px solid var(--bordes_texto); /*Bordes tipo de Habitacion*/
     border-radius: 20px;
-     color: gray;
+    color:var(--color_placeholder); /*Letras dd/mm/aaaa Desplegable*/
 }
 
 .contenedor_habitaciones {
@@ -578,13 +576,14 @@ padding: 30px;
 
 .campo_habitacion {
     width: 100%;
-    border-radius: 20px;
 }
 
 .campo_habitacion select {
     width: 90%;
-    padding: 5px;
-    border: 1px solid #d4d2d2;
+    padding: 15px;
+    border: 1px solid var(--bordes_texto); /*Bordes tipo de Habitacion*/
     border-radius: 20px;  
-     color: gray;
+    color:var(--color_placeholder); /*Letras Tipo habitacion Desplegable*/
 }
+
+/*Reservaciones Fin*/

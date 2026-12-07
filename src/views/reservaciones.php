@@ -101,7 +101,7 @@
                                 </div>
 
                                 <div class="campo_habitacion">
-                                    <label for="personas">Cantidad de huespedes</label>
+                                    <label for="personas">Huespedes</label>
                                     <select name="personas" id="personas" required>
                                         <option value="" disabled selected>
                                             Huespedes
@@ -145,6 +145,9 @@
                     <?php include __DIR__ . '/../components/footer.php'; ?>
                 </footer>
                 
-            </div>        
+            </div>    
+            
+            <script src="../assets/js/reservaciones.js"></script>
+            
     </body>
 </html> 
