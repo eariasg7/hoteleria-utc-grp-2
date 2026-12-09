@@ -1,6 +1,6 @@
 /* Portada */
 .portada {
-    background-color: #243746;
+    background-color: var(--brand-primary);
     color: white;
     text-align: center;
     padding: 50px 20px;
