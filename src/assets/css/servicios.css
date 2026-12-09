@@ -57,6 +57,7 @@
 .tarjeta h3 {
     color: var(--brand-gold);
     font-size: 22px;
+    margin-top: 15px;
 }
 
 /* Descripciones */
