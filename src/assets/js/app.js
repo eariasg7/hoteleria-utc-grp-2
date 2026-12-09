@@ -1,5 +1,8 @@
-$(document).ready(function() {
-    function login() {
-        
-    }
+$(function() {
+
+    
+    
+    
+
+
 })

@@ -27,8 +27,8 @@ $(function() {
             data: JSON.stringify(data),
             dataType: "json",
             success: function (response) {
-                console.log(response);
-                sessionStorage.setItem('sesion_usuario', JSON.stringify(response));
+                sessionStorage.setItem('sesion_usuario', JSON.stringify(response.usuario));
+                window.location.href = './dashboard.php'
             },
             error: function (xhr, status, err) {
                 errorData = JSON.parse(xhr.responseText)
