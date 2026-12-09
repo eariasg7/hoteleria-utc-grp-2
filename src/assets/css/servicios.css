@@ -39,9 +39,11 @@
     background-color: white;
     width: 300px;
     border-radius: 10px;
+    border: 2px solid var(--brand-gold);
     overflow: hidden;
     box-shadow: 0 4px 10px #cccccc;
     text-align: center;
+    
 }
 
 /* Imagenes */
