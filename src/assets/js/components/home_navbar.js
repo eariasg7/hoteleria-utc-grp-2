@@ -1,11 +1,13 @@
 $(function() {
 
     $("#btn-reservar").on("click", reservar)
+    $("#btn-login").on("click", login)
 
     function reservar(e) {
-        // para reservar debe estar logueado
-        //verifica si hay un usuario logueado
-        if(sessionStorage.getItem("usuario") !== null) { window.location.href = './src/views/reservaciones.html' }
-        else { window.location.href = './src/views/login.html' }
-    } 
+        window.location.href = './src/views/reservaciones.php' 
+    }
+    
+    function login() {
+        window.location.href = './src/views/login.html'
+    }
 })

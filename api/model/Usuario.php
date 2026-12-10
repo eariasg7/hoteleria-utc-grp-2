@@ -10,6 +10,7 @@ class Usuario {
     private string $usuario;
     private string $contrasena;
     private string $email;
+    private string $rol;
     private DateTime $creado_en;
 
     public function __construct(array $datos) {
@@ -17,6 +18,7 @@ class Usuario {
         $this->usuario = trim($datos['usuario'] ?? '');
         $this->contrasena = trim($datos['contrasena'] ?? '');
         $this->email = trim($datos['email'] ?? '');
+        $this->rol = trim($datos['rol'] ?? 'Usuario');
     }
 
     public function getId(): ?int {
@@ -43,6 +45,10 @@ class Usuario {
         return $this->creado_en;
     }
 
+    public function getRol(): string {
+        return $this->rol;
+    }
+
     public function setId(int $id): void {
         $this->id = $id;
     }
@@ -65,5 +71,9 @@ class Usuario {
 
     public function setCreado(DateTime $creado): void {
         $this->creado_en = $creado;
+    }
+
+    public function setRol(string $rol): void {
+        $this->rol = $rol;
     }
 }

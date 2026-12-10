@@ -13,12 +13,22 @@ class AuthController {
         $usuario = $this->service->findByCredentials($credenciales);
         
         if (!$usuario) {
-            http_response_code(400);
+            http_response_code(403);
             echo json_encode(["error" => "Email y/o contraseña incorrectos"]);
             return;
         }
 
-        return $usuario;
+        session_start();
+
+        $_SESSION['usuario'] = $usuario['nombre'];
+        $_SESSION['rol'] = $usuario['rol'];
+
+        echo json_encode([
+            "success" => true,
+            "usuario" => $usuario
+        ]);
+
+        return;
     }
 
     public function registrarse() {
@@ -32,7 +42,13 @@ class AuthController {
         }
         $this->service->registrarse($userdata);
 
+        session_start();
+
+        $_SESSION['usuario'] = $userdata['nombre'];
+        $_SESSION['rol'] = $userdata['rol'];
+
         echo json_encode([
+            "success" => true,
             "mensaje" => "Usuario registrado correctamente",
             "datos"   => $userdata,
         ]);

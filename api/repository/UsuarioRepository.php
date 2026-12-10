@@ -32,14 +32,15 @@ class UsuarioRepository {
 
     public function insertUsuario(Usuario $usuario) : Usuario {
         $fechaActual = new DateTime();
-        $query = $this->pdo->prepare("INSERT INTO usuarios (nombre, usuario, contrasena, email, creado_en) 
-        VALUES (:nombre, :usuario, :contrasena, :email, :creado)");
+        $query = $this->pdo->prepare("INSERT INTO usuarios (nombre, usuario, contrasena, email, rol, creado_en) 
+        VALUES (:nombre, :usuario, :contrasena, :email, :rol, :creado)");
 
         $query->execute([
             ':nombre' => $usuario->getNombre(),
             ':usuario' => $usuario->getUsuario(), 
             ':contrasena' => $usuario->getConstrasena(), 
-            ':email' => $usuario->getEmail(), 
+            ':email' => $usuario->getEmail(),
+            ':rol' => $usuario->getRol(), 
             ':creado' => $fechaActual->format('Y-m-d H:i:s')
         ]);
 
