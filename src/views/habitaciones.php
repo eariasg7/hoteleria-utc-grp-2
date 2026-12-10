@@ -163,7 +163,7 @@
     </p>
 
     <p class="precio">
-        Precio: $45 por noche
+        Precio: $65 por noche
     </p>
     <a href="reservaciones.php" class="btn btn-lg btn-primary btn-consultar">
         Reservar Habitación
@@ -247,7 +247,7 @@
     </p>
 
     <p class="precio">
-        Precio: $75 por noche
+        Precio: $100 por noche
     </p>
     <a href="reservaciones.php" class="btn btn-lg btn-primary btn-consultar">
         Reservar Habitación
@@ -328,7 +328,7 @@
     </p>
 
     <p class="precio">
-        Precio: $120 por noche
+        Precio: $165 por noche
     </p>
     <a href="reservaciones.php" class="btn btn-lg btn-primary btn-consultar">
         Reservar Habitación
