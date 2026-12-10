@@ -44,6 +44,7 @@ $(function() {
             usuario: $('#reg-email').val(),
             email: $('#reg-email').val(),
             contrasena: $('#reg-pass').val(),
+            rol: 'Usuario',
         }
         $.ajax({
             type: 'post',
@@ -51,11 +52,16 @@ $(function() {
             data: JSON.stringify(data),
             dataType: "json",
             success: function (response) {
-                console.log(response);
                 sessionStorage.setItem('sesion_usuario', JSON.stringify(response.datos));
+                $('#reg-name').val(''),
+                $('#reg-email').val(''),
+                $('#reg-email').val(''),
+                $('#reg-pass').val(''),
+                window.location.href = './dashboard.php'
             },
             error: function (xhr, status, err) {
                 console.error('Error:', xhr.status, xhr.responseText);
+                toggleMsg(`Correo electronico ${data.email} ya esta en uso, ingrese uno distinto.`)
             }
         })
     }

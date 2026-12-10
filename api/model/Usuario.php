@@ -18,7 +18,7 @@ class Usuario {
         $this->usuario = trim($datos['usuario'] ?? '');
         $this->contrasena = trim($datos['contrasena'] ?? '');
         $this->email = trim($datos['email'] ?? '');
-        $this->email = trim($datos['rol'] ?? 'Usuario');
+        $this->rol = trim($datos['rol'] ?? 'Usuario');
     }
 
     public function getId(): ?int {
@@ -46,7 +46,7 @@ class Usuario {
     }
 
     public function getRol(): string {
-        return $this->nombre;
+        return $this->rol;
     }
 
     public function setId(int $id): void {

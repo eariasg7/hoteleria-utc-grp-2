@@ -42,7 +42,13 @@ class AuthController {
         }
         $this->service->registrarse($userdata);
 
+        session_start();
+
+        $_SESSION['usuario'] = $userdata['nombre'];
+        $_SESSION['rol'] = $userdata['rol'];
+
         echo json_encode([
+            "success" => true,
             "mensaje" => "Usuario registrado correctamente",
             "datos"   => $userdata,
         ]);
