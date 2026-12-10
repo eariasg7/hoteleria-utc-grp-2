@@ -64,14 +64,14 @@
 
                             <div class="card card-primary card-outline">
                                 <div class="card-body">
-                                    <h5 class="card-title">Card title</h5>
+                                    <h5 class="card-title">Usuarios Registrados</h5>
 
                                     <p class="card-text">
-                                    Some quick example text to build on the card title and make up the bulk of the card's
-                                    content.
+                                    Cantidad de Usuarios registrados en la plataforma
                                     </p>
-                                    <a href="#" class="card-link">Card link</a>
-                                    <a href="#" class="card-link">Another link</a>
+                                    <div class="graf-card">
+                                    <canvas id="contadorUsuarios"></canvas>
+                                </div>
                                 </div>
                             </div><!-- /.card -->
                         </div>
@@ -88,7 +88,7 @@
                                             </div>
                                 </div>
                             </div>
-
+                            <!--
                             <div class="card card-primary card-outline">
                                 <div class="card-header">
                                     <h5 class="m-0">Special title treatment</h5>
@@ -100,6 +100,7 @@
                                     <a href="#" class="btn btn-primary">Go somewhere</a>
                                 </div>
                             </div>
+                            -->
                             <!-- Grafico de servicios -->
                             <div class="card card-primary card-outline">
                                 <div class="card-body">
@@ -141,5 +142,6 @@
         
         <?php include __DIR__ . '/includes/dashboard-js-includes.php'; ?>
         <script src="../assets/js/components/chart-servicios.js"></script>
+        <script src="../assets/js/components/chart-usuarios.js"></script>
     </body>
 </html>

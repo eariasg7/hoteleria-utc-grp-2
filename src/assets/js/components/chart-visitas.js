@@ -7,7 +7,7 @@ $(function() {
         new Chart(ctx, {
             type: 'bar',
             data: {
-            labels: ['Octubre', 'Nobiembre', 'Diciembre'],
+            labels: ['Octubre', 'Noviembre', 'Diciembre'],
             datasets: [{
                 label: '#Visitas',
                     type: 'bar',
