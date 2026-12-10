@@ -100,6 +100,20 @@
                                     <a href="#" class="btn btn-primary">Go somewhere</a>
                                 </div>
                             </div>
+                            <!-- Grafico de servicios -->
+                            <div class="card card-primary card-outline">
+                                <div class="card-body">
+                                    <h5 class="card-title">Servicios</h5>
+
+                                    <p class="card-text">
+                                        Reservas por servicio (datos de ejemplo)
+                                    </p>
+
+                                    <div class="graf-card">
+                                        <canvas id="misServicios"></canvas>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                         <!-- /.col-md-6 -->
                     </div>
@@ -126,5 +140,6 @@
         <?php include __DIR__ . '/includes/js-includes.php'; ?>
         
         <?php include __DIR__ . '/includes/dashboard-js-includes.php'; ?>
+        <script src="../assets/js/components/chart-servicios.js"></script>
     </body>
 </html>
