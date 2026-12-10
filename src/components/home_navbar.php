@@ -46,16 +46,16 @@
 
             <ul class="navbar-nav navbar-m align-items-lg-center">
                 <li class="nav-item active">
-                    <a class="nav-link" href="#inicio">Inicio</a>
+                    <a class="nav-link" href="/hoteleria-utc-grp-2/index.php">Inicio</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#habitaciones">Habitaciones</a>
+                    <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/habitaciones.php">Habitaciones</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#experiencias">Gastronomía</a>
+                    <a class="nav-link" href="/hoteleria-utc-grp-2/index.php#experiencias">Gastronomía</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#experiencias">Experiencias</a>
+                    <a class="nav-link" href="/hoteleria-utc-grp-2/index.php#experiencias">Experiencias</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/servicios.html">Servicios</a>
@@ -67,13 +67,13 @@
 
             <!-- BOTONES -->
             <div class="navbar-actions">
-                <a href="#reservar" id="btn-reservar"
+                <a href="/hoteleria-utc-grp-2/src/views/reservaciones.php" id="btn-reservar"
                     class="btn btn-sabana-primary">
                     <i class="far fa-calendar-alt mr-1"></i>
                     Reservar Ahora
                 </a>
 
-                <a href="#login" id="btn-login"
+                <a href="/hoteleria-utc-grp-2/src/views/login.html" id="btn-login"
                     class="btn btn-sabana-primary">
                     <i class="fas fa-sign-in-alt mr-1"></i>
                     Login

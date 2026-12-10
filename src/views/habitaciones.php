@@ -57,10 +57,10 @@
                             <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/habitaciones.php">Habitaciones</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#experiencias">Gastronomía</a>
+                            <a class="nav-link" href="../../index.php#experiencias">Gastronomía</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#experiencias">Experiencias</a>
+                            <a class="nav-link" href="../../index.php#experiencias">Experiencias</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/servicios.html">Servicios</a>
@@ -70,12 +70,12 @@
                         </li>
                     </ul>
                     <div class="d-flex align-items-center ml-lg-auto navbar-actions">
-                        <a href="#reservar" id="btn-reservar"
+                        <a href="reservaciones.php" id="btn-reservar"
                         class="btn btn-sabana-primary mr-2">
                             <i class="far fa-calendar-alt mr-1"></i>
                             Reservar Ahora
                         </a>
-                        <a href="#login" id="btn-login"
+                        <a href="login.html" id="btn-login"
                         class="btn btn-sabana-primary">
                             <i class="fas fa-sign-in-alt mr-1"></i>
                             Login
@@ -165,8 +165,8 @@
     <p class="precio">
         Precio: $45 por noche
     </p>
-    <a href="" class="btn btn-lg btn-primary btn-consultar">
-        Revisar Disponibilidad
+    <a href="reservaciones.php" class="btn btn-lg btn-primary btn-consultar">
+        Reservar Habitación
     </a>
 
    </article>
@@ -249,8 +249,8 @@
     <p class="precio">
         Precio: $75 por noche
     </p>
-    <a href="" class="btn btn-lg btn-primary btn-consultar">
-        Revisar Disponibilidad
+    <a href="reservaciones.php" class="btn btn-lg btn-primary btn-consultar">
+        Reservar Habitación
     </a>
 
     </article>
@@ -330,8 +330,8 @@
     <p class="precio">
         Precio: $120 por noche
     </p>
-    <a href="" class="btn btn-lg btn-primary btn-consultar">
-        Revisar Disponibilidad
+    <a href="reservaciones.php" class="btn btn-lg btn-primary btn-consultar">
+        Reservar Habitación
     </a>
 
 </article>
