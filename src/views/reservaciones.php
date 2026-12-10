@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Hotel Sabana | Reservaciones</title>
         
+        
         <!-- Google Font: Source Sans Pro -->
             <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
             <!-- Font Awesome -->
@@ -18,6 +19,7 @@
             
     </head>
     <body>
+        
             <div class="wrapper">
                 <nav class="navbar navbar-expand-lg navbar-light navbar-sabana sticky-top">
                     <!-- BRAND / LOGO -->
@@ -57,7 +59,7 @@
                             <p class="text-center text-muted mb-4">
                                 Complete los datos para realizar su reservación
                             </p>
-                        <form class="formulario_registro">
+                        <form class="formulario_registro" id="formulario_registro">
                             <label for="nombre">Nombre completo</label>
                             <input type="text"
                             name="nombre"
@@ -132,7 +134,7 @@
                             </div>                        
                             
                             <button type="submit" class="btn btn-sabana-primary btn-block mt-3">Reservar ahora</button>
-                            </div>                            
+                                                     
 
                             
                         </form>

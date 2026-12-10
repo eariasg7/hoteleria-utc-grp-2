@@ -61,7 +61,7 @@
                     <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/servicios.html">Servicios</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/ubicacion.html">Ubicación</a>
+                    <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/ubicacion.php">Ubicación</a>
                 </li>
             </ul>
 

@@ -1,3 +1,4 @@
+let formulario_registro = document.getElementById("formulario_registro");
 let nombre = document.getElementById("nombre");
 let documento = document.getElementById("documento");
 let telefono = document.getElementById("telefono");
@@ -6,6 +7,21 @@ let habitacion = document.getElementById("habitacion");
 let personas = document.getElementById("personas");
 let entrada = document.getElementById("entrada");
 let salida = document.getElementById("salida");
+
+formulario_registro.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    console.log("Nombre: " + nombre.value);
+    console.log("Documento: " + documento.value);
+    console.log("Telefono: " + telefono.value);
+    console.log("Email: " + email.value);
+    console.log("Habitacion: " + habitacion.value);
+    console.log("Huespedes: " + personas.value);
+    console.log("Entrada: " + entrada.value);
+    console.log("Salida: " + salida.value);
+
+});
 
 
 nombre.addEventListener("focus", function() {
@@ -44,38 +60,35 @@ email.style.backgroundColor = "";
 return true;
 });
 
-habitacion.addEventListener("focus", function() {
-habitacion.style.backgroundColor = "lightyellow";
-return true;
-});
-habitacion.addEventListener("blur", function() {
-habitacion.style.backgroundColor = "";
-return true;
+telefono.addEventListener("input", function() {
+    telefono.value = telefono.value.replace(/[^0-9]/g, "");
 });
 
-personas.addEventListener("focus", function() {
-personas.style.backgroundColor = "lightyellow";
-return true;
-});
-personas.addEventListener("blur", function() {
-personas.style.backgroundColor = "";
-return true;
-});
+habitacion.addEventListener("change", function() {
 
-entrada.addEventListener("focus", function() {
-entrada.style.backgroundColor = "lightyellow";
-return true;
-});
-entrada.addEventListener("blur", function() {
-entrada.style.backgroundColor = "";
-return true;
-});
+    personas.value = "";
+    let Huespedes;
 
-salida.addEventListener("focus", function() {
-salida.style.backgroundColor = "lightyellow";
-return true;
-});
-salida.addEventListener("blur", function() {
-salida.style.backgroundColor = "";
-return true;
+    switch (habitacion.value) {
+        case "individual":
+            Huespedes = 2;
+            break;
+
+            case "doble":
+            Huespedes = 3;
+            break;
+
+        case "suite":
+            Huespedes = 2;
+            break;
+    }
+
+    for (let i = 0; i < personas.options.length; i++) {
+
+    let opcion = personas.options[i];
+
+    opcion.disabled = opcion.value == "" || opcion.value > Huespedes;
+    opcion.hidden = opcion.value > Huespedes;
+    }
+
 });
