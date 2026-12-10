@@ -128,9 +128,11 @@
                         nacionales e internacionales preparados
                         para ofrecerte una gran experiencia.
                     </p>
-                    <button type="button" class="btn btn-success">
-        Reservar
-    </button>
+                    <a href="#reserva" class="btn btn-sabana-primary">
+                        Reservar
+                    </a>
+        
+    
                 </div>
             </div>    
 
@@ -147,9 +149,10 @@
                         tratamientos, masajes y espacios
                         diseñados para tu bienestar.
                     </p>
-                    <button type="button" class="btn btn-success">
+                    <a href="#reserva" class="btn btn-sabana-primary">
                         Reservar
-                    </button>
+                    </a>
+                    
                 </div>
             </div>
 
@@ -166,9 +169,10 @@
                     turísticos de la ciudad con recorridos
                     y actividades para nuestros huéspedes.
                 </p>
-                <button type="button" class="btn btn-success">
-                    Reservar
-                </button>
+                    <a href="#reserva" class="btn btn-sabana-primary">
+                        Reservar
+                    </a>
+                
 
                 </div>
             </div>
@@ -186,9 +190,10 @@
                         conferencias, celebraciones y
                         eventos empresariales.
                     </p>
-                    <button type="button" class="btn btn-success">
+                    <a href="#reserva" class="btn btn-sabana-primary">
                         Reservar
-                    </button>
+                    </a>
+                    
                 </div>
             </div>
 
@@ -212,6 +217,49 @@
 
     </main>
 
+    <!-- PARA RESERVA DE SERVICIO -->
+<section class="container mb-5" id="reserva">
+
+    <h2 class="titulo">Reserva de servicios</h2>
+
+    <form id="formReserva">
+
+        <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" id="nombreReserva" class="form-control" required>
+        </div>
+
+        <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" id="correoReserva" class="form-control" required>
+        </div>
+
+        <div class="form-group">
+            <label>Servicio</label>
+            <select id="servicioReserva" class="form-control" required>
+                <option value="">Seleccione un servicio</option>
+                <option>Restaurante</option>
+                <option>Spa y bienestar</option>
+                <option>Tours y excursiones</option>
+                <option>Salones de eventos</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Fecha de reserva</label>
+            <input type="date" id="fechaReserva" class="form-control" required>
+        </div>
+
+        <button type="submit" class="btn btn-sabana-primary">
+            Confirmar reserva
+        </button>
+
+        <p id="mensajeReserva"></p>
+
+    </form>
+
+</section>
+
     <!-- Contacto -->
     <footer id="contacto">
         <h2>Hotel Sabana</h2>
@@ -220,6 +268,8 @@
         <p>Correo: info@hotelsabana.com</p>
         <p>© 2026 Hotel Sabana</p>
     </footer>
+
+    <script src="../assets/js/components/servicios.js"></script>
 
 </body>
 </html>
