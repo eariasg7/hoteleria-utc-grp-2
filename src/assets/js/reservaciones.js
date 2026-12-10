@@ -21,6 +21,12 @@ formulario_registro.addEventListener("submit", function(event) {
     console.log("Entrada: " + entrada.value);
     console.log("Salida: " + salida.value);
 
+    flashy("¡Reservación exitosa!", {
+        type: "success",
+        position: "bottom-right",
+        duration: 5000
+    });
+
 });
 
 
@@ -90,5 +96,7 @@ habitacion.addEventListener("change", function() {
     opcion.disabled = opcion.value == "" || opcion.value > Huespedes;
     opcion.hidden = opcion.value > Huespedes;
     }
+
+
 
 });

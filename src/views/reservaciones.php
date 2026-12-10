@@ -149,6 +149,8 @@
             </div>    
             
             <script src="../assets/js/reservaciones.js"></script>
+            <script src="../assets/js/flashy.js"></script>
+
             
     </body>
 </html> 
