@@ -52,9 +52,6 @@
                     <a class="nav-link" href="/hoteleria-utc-grp-2/src/views/habitaciones.php">Habitaciones</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/hoteleria-utc-grp-2/index.php#experiencias">Gastronomía</a>
-                </li>
-                <li class="nav-item">
                     <a class="nav-link" href="/hoteleria-utc-grp-2/index.php#experiencias">Experiencias</a>
                 </li>
                 <li class="nav-item">
