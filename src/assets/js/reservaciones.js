@@ -76,11 +76,11 @@ habitacion.addEventListener("change", function() {
     let Huespedes;
 
     switch (habitacion.value) {
-        case "individual":
+        case "estandar":
             Huespedes = 2;
             break;
 
-            case "doble":
+            case "superior":
             Huespedes = 3;
             break;
 

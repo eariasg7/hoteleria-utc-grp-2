@@ -19,10 +19,10 @@
             
     </head>
     <body>
-        
+            
             <div class="wrapper">
                 <nav class="navbar navbar-expand-lg navbar-light navbar-sabana sticky-top">
-                    <!-- BRAND / LOGO -->
+                    <!-- Logo y direccionamiento a Index -->
                     <a class="navbar-brand navbar-brand-logo" href="../../index.php">
                         <!-- SVG Line-Art Logo Emblem (Orchid + City Skyline) -->
                         <div class="logo-svg-wrapper">
@@ -52,6 +52,7 @@
                                 <span class="brand-subtitle">SAN JOSÉ | COSTA RICA</span>
                             </div>
                     </a>
+                    <!-- Logo y direccionamiento a Index -->
                 </nav>
                 <main>
                     <div class="contenedor">
@@ -75,7 +76,7 @@
                             required>
 
                             <label for="telefono">Numero de telefono</label>
-                            <input type="text"
+                            <input type="tel"
                             name="telefono"
                             id="telefono"
                             placeholder=" Numero de telefono"
@@ -95,8 +96,8 @@
                                         <option value="" disabled selected>
                                             Tipo de habitación
                                         </option>
-                                        <option value="individual">Estandar</option>
-                                        <option value="doble">Superior</option>
+                                        <option value="estandar">Estandar</option>
+                                        <option value="superior">Superior</option>
                                         <option value="suite">Suite</option>
                                     </select>
                                 </div>
@@ -134,9 +135,7 @@
                             </div>                        
                             
                             <button type="submit" class="btn btn-sabana-primary btn-block mt-3">Reservar ahora</button>
-                                                     
-
-                            
+                           
                         </form>
                     </div>  
                 </main>
@@ -148,8 +147,9 @@
                 
             </div>    
             
-            <script src="../assets/js/reservaciones.js"></script>
             <script src="../assets/js/flashy.js"></script>
+            <script src="../assets/js/reservaciones.js"></script>
+            
 
             
     </body>
