@@ -15,7 +15,7 @@ class Database {
             $host = getenv('DB_HOST') ?: 'localhost';
             $bd   = getenv('DB_NAME') ?: 'hotel_db';
             $user = getenv('DB_USER') ?: 'root';
-            $pass = getenv('DB_PASS') ?: '1234';
+            $pass = getenv('DB_PASS') ?: 'root';
 
             try {
                 self::$pdo = new PDO(
